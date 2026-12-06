@@ -1,5 +1,3 @@
-import 'devextreme/dist/css/dx.common.css';
-import 'devextreme/dist/css/dx.light.css';
 import { Route, Routes } from "react-router-dom";
 import Layout from "./component/layout/Layout";
 import AllProductsPage from "./pages/AllProducts";

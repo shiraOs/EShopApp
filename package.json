@@ -15,8 +15,7 @@
     "react-icons": "^4.3.1",
     "react-router-dom": "^6.2.1",
     "react-scripts": "5.0.0",
-    "react-simple-star-rating": "^4.0.5",
-    "devextreme": "^21.2.4"
+    "react-simple-star-rating": "^4.0.5"
   },
   "scripts": {
     "start-client": "react-scripts start",
