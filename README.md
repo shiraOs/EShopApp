@@ -1,18 +1,29 @@
 # Ecommerce Shopping App
 
-This project was built using React.js, Node.js & express.\
-Deployed with Heroku.
+This project uses React, Vite, Node.js, and Express. Use Node.js 20.19+ on
+Node 20, 22.12+ on Node 22, or Node.js 24 or later.
 
-In the project directory, you can run:
+## Run a production build locally
 
-1. ### `npm install`
-2. ### `npm run build`
-3. ### `npm start`
+```sh
+npm ci
+npm run build
+npm start
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Open [http://localhost:3000](http://localhost:3000). The build also installs
+the Express server dependencies from the server lockfile.
 
-#
+## Develop the frontend
 
-Run the app in the deployment mode.\
-Open [https://my-eshopping-app.herokuapp.com/](https://my-eshopping-app.herokuapp.com/) to view it in your browser.
+Run `npm ci` and `npm --prefix server ci`, then run `npm start` and
+`npm run start-client` in separate terminals. Open
+[http://localhost:5173](http://localhost:5173). The frontend dev server
+forwards product requests to Express on port 3000. Set `API_PROXY_TARGET`
+when Express is listening elsewhere.
+
+Run `npm test` to run frontend tests.
+
+## Deployment
+
+The project was originally deployed [on Heroku](https://my-eshopping-app.herokuapp.com/).
